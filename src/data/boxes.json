@@ -1,0 +1,928 @@
+{
+  "boxes": [
+    {
+      "id": 1,
+      "name": "Pokemon 151",
+      "language": "KR",
+      "price": 95.00,
+      "imageUrl": "/images/boxes/151kr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Charizard ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/151/charizardex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Mew ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/mew-ex-151.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Mewtwo ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/mewtwo-sar-151.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Erika's Invitation SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/erika-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Gengar ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/gengar-ex-151.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Alakazam ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/alakazam-ex-151.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Zapdos ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/zapdos-ex-151.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Articuno ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/articuno-ex-151.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "VSTAR Universe",
+      "language": "JP",
+      "price": 95.00,
+      "imageUrl": "/images/boxes/vstaruniversekr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Giratina VSTAR UR",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/giratina-vstar-ur.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Charizard VSTAR SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/charizard-vstar-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Lugia V SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/lugia-v-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rayquaza VMAX CSR",
+          "price": 0,
+          "rarity": "Character Super Rare",
+          "imageUrl": "/images/cards/rayquaza-vmax-csr.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Pikachu VMAX CSR",
+          "price": 0,
+          "rarity": "Character Super Rare",
+          "imageUrl": "/images/cards/pikachu-vmax-csr.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Mewtwo VSTAR SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/mewtwo-vstar-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Arceus VSTAR UR",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/arceus-vstar-ur.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Zeraora VMAX CSR",
+          "price": 0,
+          "rarity": "Character Super Rare",
+          "imageUrl": "/images/cards/zeraora-vmax-csr.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Blue Sky Stream",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/blueskykr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Rayquaza VMAX",
+          "price": 0,
+          "rarity": "VMAX",
+          "imageUrl": "/images/cards/rayquaza-vmax-blue.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Dragonite V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/dragonite-v.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Noivern V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/noivern-v.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Tornadus V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/tornadus-v.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Golurk V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/golurk-v.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rillaboom V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/rillaboom-v.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Medicham V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/medicham-v.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Sandaconda V",
+          "price": 0,
+          "rarity": "V",
+          "imageUrl": "/images/cards/sandaconda-v.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Terastal Festival ex",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/terastalfestivalkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Pikachu ex",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/pikachu-ex-terastal.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Garchomp ex",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/garchomp-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Dragapult ex",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/dragapult-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Charizard ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/charizard-ex-terastal.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Hydreigon ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/hydreigon-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Gouging Fire ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/gouging-fire-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Eevee",
+          "price": 0,
+          "rarity": "Art Rare",
+          "imageUrl": "/images/cards/eevee-ar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Iono SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/iono-sar-terastal.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Super Electric Breaker",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/superelectricbreakerkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Miraidon ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/miraidon-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Iron Thorns ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/iron-thorns-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Raging Bolt ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/raging-bolt-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Zapdos ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/zapdos-ex-electric.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Pikachu ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/pikachu-ex-electric.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Tapu Koko ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/tapu-koko-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Pawmot ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/pawmot-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Nemona SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/nemona-sar.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "The Glory of Team Rocket",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/gloryofteamrocketkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Giovanni's Charisma SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/giovanni-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rocket's Mewtwo ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/rocket-mewtwo-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rocket's Persian ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/rocket-persian-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rocket's Zapdos ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/rocket-zapdos-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rocket's Moltres ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/rocket-moltres-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rocket's Articuno ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/rocket-articuno-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Arbok ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/arbok-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Weezing ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/weezing-ex.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Mega Brave",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/megabravekr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "M Lucario EX",
+          "price": 0,
+          "rarity": "Mega EX",
+          "imageUrl": "/images/cards/m-lucario-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Lucario EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/lucario-ex-mega.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Korrina Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/korrina-fa.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Heracross EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/heracross-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Dragonite EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/dragonite-ex-mega.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Toxicroak EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/toxicroak-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Seismitoad EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/seismitoad-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Battle Reporter",
+          "price": 0,
+          "rarity": "Uncommon",
+          "imageUrl": "/images/cards/battle-reporter.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Black Bolt",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/blackboltkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Zekrom EX SR",
+          "price": 0,
+          "rarity": "Secret Rare",
+          "imageUrl": "/images/cards/zekrom-ex-sr.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Zekrom EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/zekrom-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Bianca Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/bianca-fa.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Landorus EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/landorus-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "White Kyurem EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/white-kyurem-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Celebi EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/celebi-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Keldeo EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/keldeo-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Black Kyurem EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/black-kyurem-ex.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Mega Symphonia",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/megasymphoniakr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "M Gardevoir EX",
+          "price": 0,
+          "rarity": "Mega EX",
+          "imageUrl": "/images/cards/m-gardevoir-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Gardevoir EX Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/gardevoir-ex-fa.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "M Altaria EX",
+          "price": 0,
+          "rarity": "Mega EX",
+          "imageUrl": "/images/cards/m-altaria-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Florges EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/florges-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Dragonite EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/dragonite-ex-sym.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Sylveon EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/sylveon-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Goodra EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/goodra-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Pokemon Fan Club",
+          "price": 0,
+          "rarity": "Uncommon",
+          "imageUrl": "/images/cards/pokemon-fan-club.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "White Flare",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/whiteflarekr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Reshiram EX SR",
+          "price": 0,
+          "rarity": "Secret Rare",
+          "imageUrl": "/images/cards/reshiram-ex-sr.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Reshiram EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/reshiram-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Cheren Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/cheren-fa.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Entei EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/entei-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Cresselia EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/cresselia-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Raikou EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/raikou-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Registeel EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/registeel-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Ho-Oh EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/ho-oh-ex.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Crimson Haze",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/crimsonhazekr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Terapagos ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/terapagos-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/bloodmoon-ursaluna-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Chi-Yu ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/chi-yu-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Armarouge ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/armarouge-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Revavroom ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/revavroom-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Pecharunt ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/pecharunt-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rika SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/rika-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Fezandipiti ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/fezandipiti-ex.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Clay Burst",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/clayburstkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Iono SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/iono-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Koraidon ex SAR",
+          "price": 0,
+          "rarity": "Special Art Rare",
+          "imageUrl": "/images/cards/koraidon-ex-sar.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Great Tusk ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/great-tusk-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Sandy Shocks ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/sandy-shocks-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Tyranitar ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/tyranitar-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Garchomp ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/garchomp-ex-clay.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Eiscue ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/eiscue-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Wo-Chien ex",
+          "price": 0,
+          "rarity": "Ultra Rare",
+          "imageUrl": "/images/cards/wo-chien-ex.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Inferno X",
+      "language": "JP",
+      "price": 0,
+      "imageUrl": "/images/boxes/infernoxkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "Charizard GX RR",
+          "price": 0,
+          "rarity": "Rainbow Rare",
+          "imageUrl": "/images/cards/charizard-gx-rr.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Entei GX",
+          "price": 0,
+          "rarity": "GX",
+          "imageUrl": "/images/cards/entei-gx.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Salazzle GX",
+          "price": 0,
+          "rarity": "GX",
+          "imageUrl": "/images/cards/salazzle-gx.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Torkoal GX",
+          "price": 0,
+          "rarity": "GX",
+          "imageUrl": "/images/cards/torkoal-gx.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Turtonator GX",
+          "price": 0,
+          "rarity": "GX",
+          "imageUrl": "/images/cards/turtonator-gx.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Ho-Oh GX",
+          "price": 0,
+          "rarity": "GX",
+          "imageUrl": "/images/cards/ho-oh-gx.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Kiawe Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/kiawe-fa.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Reshiram GX",
+          "price": 0,
+          "rarity": "GX",
+          "imageUrl": "/images/cards/reshiram-gx.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Mega Dream EX",
+      "language": "KR",
+      "price": 0,
+      "imageUrl": "/images/boxes/megadreamboxkr.webp",
+      "cardmarketProductId": "",
+      "topCards": [
+        {
+          "name": "M Rayquaza EX",
+          "price": 0,
+          "rarity": "Mega EX",
+          "imageUrl": "/images/cards/m-rayquaza-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Rayquaza EX Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/rayquaza-ex-fa.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Latios EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/latios-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Latias EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/latias-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Thundurus EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/thundurus-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Hydreigon EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/hydreigon-ex-dream.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Shaymin EX",
+          "price": 0,
+          "rarity": "EX",
+          "imageUrl": "/images/cards/shaymin-ex.jpg",
+          "cardmarketId": ""
+        },
+        {
+          "name": "Winona Full Art",
+          "price": 0,
+          "rarity": "Full Art",
+          "imageUrl": "/images/cards/winona-fa.jpg",
+          "cardmarketId": ""
+        }
+      ]
+    }
+  ]
+}
